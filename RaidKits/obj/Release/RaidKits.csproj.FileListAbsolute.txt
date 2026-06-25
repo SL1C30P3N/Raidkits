@@ -1,0 +1,10 @@
+C:\Projects\SPT Mods\RaidKits\source\RaidKits\bin\Release\config.json
+C:\Projects\SPT Mods\RaidKits\source\RaidKits\bin\Release\RaidKits.deps.json
+C:\Projects\SPT Mods\RaidKits\source\RaidKits\bin\Release\RaidKits.dll
+C:\Projects\SPT Mods\RaidKits\source\RaidKits\obj\Release\RaidKits.csproj.AssemblyReference.cache
+C:\Projects\SPT Mods\RaidKits\source\RaidKits\obj\Release\RaidKits.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\SPT Mods\RaidKits\source\RaidKits\obj\Release\RaidKits.csproj.CoreCompileInputs.cache
+C:\Projects\SPT Mods\RaidKits\source\RaidKits\obj\Release\RaidKits.dll
+C:\Projects\SPT Mods\RaidKits\source\RaidKits\obj\Release\refint\RaidKits.dll
+C:\Projects\SPT Mods\RaidKits\source\RaidKits\obj\Release\ref\RaidKits.dll
+C:\Projects\SPT Mods\RaidKits\source\RaidKits\bin\Release\extra_kits.json
